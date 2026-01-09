@@ -1,26 +1,136 @@
+import { motion } from "framer-motion";
+
 export default function Home() {
   return (
-    <main style={{ padding: "40px", fontFamily: "Arial" }}>
-      <h1>Kunal Nagarchi</h1>
-      <h3>Digital Marketing & Operations Professional</h3>
+    <main style={{ fontFamily: "Inter, Arial, sans-serif", background: "linear-gradient(135deg,#0f172a,#020617)", color: "#e5e7eb", minHeight: "100vh" }}>
+      {/* HERO */}
+      <section style={{ maxWidth: "1100px", margin: "0 auto", padding: "80px 20px" }}>
+        <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} style={{ fontSize: "48px", fontWeight: "800", marginBottom: "16px" }}>
+          Kunal Nagarchi
+        </motion.h1>
+        <motion.h2 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} style={{ fontSize: "22px", color: "#38bdf8", marginBottom: "24px" }}>
+          Digital Marketing • B2B Sales • Operations (SAP MM)
+        </motion.h2>
+        <p style={{ maxWidth: "720px", fontSize: "18px", lineHeight: "1.6", color: "#cbd5f5" }}>
+          Result‑oriented professional helping companies grow through data‑driven digital marketing, high‑performance B2B sales, and SAP‑driven operational excellence.
+        </p>
+        <div style={{ display: "flex", gap: "16px", marginTop: "32px", flexWrap: "wrap" }}>
+          <a href="mailto:kunalnangarchikn123@gmail.com" style={btnPrimary}>Hire Me</a>
+          <a href="https://www.linkedin.com/in/kunal-nagarchi" target="_blank" style={btnSecondary}>LinkedIn</a>
+        </div>
+      </section>
 
-      <p>
-        Result-oriented professional with expertise in Digital Marketing, B2B
-        Sales, CRM, and SAP MM. Helping companies grow through data-driven
-        strategies.
-      </p>
+      {/* STATS */}
+      <section style={{ background: "#020617" }}>
+        <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "60px 20px", display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(200px,1fr))", gap: "24px" }}>
+          {stats.map((s, i) => (
+            <div key={i} style={card}>
+              <h3 style={{ fontSize: "36px", fontWeight: "800", color: "#38bdf8" }}>{s.value}</h3>
+              <p style={{ color: "#cbd5f5" }}>{s.label}</p>
+            </div>
+          ))}
+        </div>
+      </section>
 
-      <h2>Core Skills</h2>
-      <ul>
-        <li>Digital Marketing & Lead Generation</li>
-        <li>B2B Sales & CRM Management</li>
-        <li>SAP MM & Procurement</li>
-        <li>Tender & Compliance Handling</li>
-      </ul>
+      {/* SKILLS */}
+      <section style={{ maxWidth: "1100px", margin: "0 auto", padding: "80px 20px" }}>
+        <h2 style={sectionTitle}>Core Expertise</h2>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(260px,1fr))", gap: "24px" }}>
+          {skills.map((s, i) => (
+            <div key={i} style={card}>{s}</div>
+          ))}
+        </div>
+      </section>
 
-      <h2>Contact</h2>
-      <p>Email: kunalnangarchikn123@gmail.com</p>
-      <p>LinkedIn: linkedin.com/in/kunal-nagarchi</p>
+      {/* EXPERIENCE */}
+      <section style={{ background: "#020617" }}>
+        <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "80px 20px" }}>
+          <h2 style={sectionTitle}>Professional Experience</h2>
+          {experience.map((e, i) => (
+            <div key={i} style={{ ...card, marginBottom: "20px" }}>
+              <h3 style={{ fontSize: "20px", fontWeight: "700" }}>{e.role}</h3>
+              <p style={{ color: "#38bdf8", marginBottom: "8px" }}>{e.company}</p>
+              <ul style={{ lineHeight: "1.6", color: "#cbd5f5" }}>
+                {e.points.map((p, j) => <li key={j}>• {p}</li>)}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer style={{ textAlign: "center", padding: "40px 20px", color: "#94a3b8" }}>
+        <p>📧 kunalnangarchikn123@gmail.com | 📍 Udaipur, India</p>
+        <p style={{ marginTop: "8px" }}>© {new Date().getFullYear()} Kunal Nagarchi</p>
+      </footer>
     </main>
   );
 }
+
+const btnPrimary = {
+  background: "#38bdf8",
+  color: "#020617",
+  padding: "14px 26px",
+  borderRadius: "12px",
+  fontWeight: "700",
+  textDecoration: "none",
+};
+
+const btnSecondary = {
+  border: "1px solid #38bdf8",
+  color: "#38bdf8",
+  padding: "14px 26px",
+  borderRadius: "12px",
+  fontWeight: "700",
+  textDecoration: "none",
+};
+
+const card = {
+  background: "rgba(255,255,255,0.04)",
+  borderRadius: "16px",
+  padding: "24px",
+  boxShadow: "0 20px 40px rgba(0,0,0,0.3)",
+};
+
+const sectionTitle = {
+  fontSize: "32px",
+  fontWeight: "800",
+  marginBottom: "32px",
+};
+
+const stats = [
+  { value: "20%+", label: "Engagement Growth" },
+  { value: "30%+", label: "Social Media Reach" },
+  { value: "25%+", label: "Lead Growth" },
+  { value: "5+", label: "Industries Served" },
+];
+
+const skills = [
+  "Digital Marketing & Growth Strategy",
+  "B2B Sales & CRM Optimization",
+  "SAP MM • Procurement • Vendor Management",
+  "Tender Documentation & Compliance",
+  "Analytics, Reporting & Process Automation",
+  "Client Communication & Stakeholder Management",
+];
+
+const experience = [
+  {
+    role: "Marketing Executive (Offer Department)",
+    company: "Tempsens, Udaipur",
+    points: [
+      "Managed SAP‑based quotations and technical offers",
+      "Handled large‑scale industrial tender documentation",
+      "Ensured 100% compliance with client specifications",
+    ],
+  },
+  {
+    role: "Digital Marketing & Sales Executive",
+    company: "Gulshan Infra Projects Pvt. Ltd.",
+    points: [
+      "Improved online engagement by 20%",
+      "Increased social media growth by 30%",
+      "Optimized CRM to improve lead conversion",
+    ],
+  },
+];
