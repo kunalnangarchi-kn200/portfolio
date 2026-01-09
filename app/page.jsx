@@ -1,103 +1,8 @@
+"use client"; // Next.js App Router ke liye zaroori hai agar aap motion use kar rahe hain
+
 import { motion } from "framer-motion";
 
-export default function Home() {
-  return (
-    <main style={{ fontFamily: "Inter, Arial, sans-serif", background: "linear-gradient(135deg,#0f172a,#020617)", color: "#e5e7eb", minHeight: "100vh" }}>
-      {/* HERO */}
-      <section style={{ maxWidth: "1100px", margin: "0 auto", padding: "80px 20px" }}>
-        <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} style={{ fontSize: "48px", fontWeight: "800", marginBottom: "16px" }}>
-          Kunal Nagarchi
-        </motion.h1>
-        <motion.h2 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} style={{ fontSize: "22px", color: "#38bdf8", marginBottom: "24px" }}>
-          Digital Marketing • B2B Sales • Operations (SAP MM)
-        </motion.h2>
-        <p style={{ maxWidth: "720px", fontSize: "18px", lineHeight: "1.6", color: "#cbd5f5" }}>
-          Result‑oriented professional helping companies grow through data‑driven digital marketing, high‑performance B2B sales, and SAP‑driven operational excellence.
-        </p>
-        <div style={{ display: "flex", gap: "16px", marginTop: "32px", flexWrap: "wrap" }}>
-          <a href="mailto:kunalnangarchikn123@gmail.com" style={btnPrimary}>Hire Me</a>
-          <a href="https://www.linkedin.com/in/kunal-nagarchi" target="_blank" style={btnSecondary}>LinkedIn</a>
-        </div>
-      </section>
-
-      {/* STATS */}
-      <section style={{ background: "#020617" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "60px 20px", display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(200px,1fr))", gap: "24px" }}>
-          {stats.map((s, i) => (
-            <div key={i} style={card}>
-              <h3 style={{ fontSize: "36px", fontWeight: "800", color: "#38bdf8" }}>{s.value}</h3>
-              <p style={{ color: "#cbd5f5" }}>{s.label}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* SKILLS */}
-      <section style={{ maxWidth: "1100px", margin: "0 auto", padding: "80px 20px" }}>
-        <h2 style={sectionTitle}>Core Expertise</h2>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(260px,1fr))", gap: "24px" }}>
-          {skills.map((s, i) => (
-            <div key={i} style={card}>{s}</div>
-          ))}
-        </div>
-      </section>
-
-      {/* EXPERIENCE */}
-      <section style={{ background: "#020617" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "80px 20px" }}>
-          <h2 style={sectionTitle}>Professional Experience</h2>
-          {experience.map((e, i) => (
-            <div key={i} style={{ ...card, marginBottom: "20px" }}>
-              <h3 style={{ fontSize: "20px", fontWeight: "700" }}>{e.role}</h3>
-              <p style={{ color: "#38bdf8", marginBottom: "8px" }}>{e.company}</p>
-              <ul style={{ lineHeight: "1.6", color: "#cbd5f5" }}>
-                {e.points.map((p, j) => <li key={j}>• {p}</li>)}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* FOOTER */}
-      <footer style={{ textAlign: "center", padding: "40px 20px", color: "#94a3b8" }}>
-        <p>📧 kunalnangarchikn123@gmail.com | 📍 Udaipur, India</p>
-        <p style={{ marginTop: "8px" }}>© {new Date().getFullYear()} Kunal Nagarchi</p>
-      </footer>
-    </main>
-  );
-}
-
-const btnPrimary = {
-  background: "#38bdf8",
-  color: "#020617",
-  padding: "14px 26px",
-  borderRadius: "12px",
-  fontWeight: "700",
-  textDecoration: "none",
-};
-
-const btnSecondary = {
-  border: "1px solid #38bdf8",
-  color: "#38bdf8",
-  padding: "14px 26px",
-  borderRadius: "12px",
-  fontWeight: "700",
-  textDecoration: "none",
-};
-
-const card = {
-  background: "rgba(255,255,255,0.04)",
-  borderRadius: "16px",
-  padding: "24px",
-  boxShadow: "0 20px 40px rgba(0,0,0,0.3)",
-};
-
-const sectionTitle = {
-  fontSize: "32px",
-  fontWeight: "800",
-  marginBottom: "32px",
-};
-
+// 1. Data arrays ko upar define karna best practice hai
 const stats = [
   { value: "20%+", label: "Engagement Growth" },
   { value: "30%+", label: "Social Media Reach" },
@@ -134,3 +39,115 @@ const experience = [
     ],
   },
 ];
+
+// 2. Styling objects
+const btnPrimary = {
+  background: "#38bdf8",
+  color: "#020617",
+  padding: "14px 26px",
+  borderRadius: "12px",
+  fontWeight: "700",
+  textDecoration: "none",
+  display: "inline-block",
+};
+
+const btnSecondary = {
+  border: "1px solid #38bdf8",
+  color: "#38bdf8",
+  padding: "14px 26px",
+  borderRadius: "12px",
+  fontWeight: "700",
+  textDecoration: "none",
+  display: "inline-block",
+};
+
+const card = {
+  background: "rgba(255,255,255,0.04)",
+  borderRadius: "16px",
+  padding: "24px",
+  boxShadow: "0 20px 40px rgba(0,0,0,0.3)",
+};
+
+const sectionTitle = {
+  fontSize: "32px",
+  fontWeight: "800",
+  marginBottom: "32px",
+};
+
+export default function Home() {
+  return (
+    <main style={{ fontFamily: "Inter, Arial, sans-serif", background: "linear-gradient(135deg,#0f172a,#020617)", color: "#e5e7eb", minHeight: "100vh" }}>
+      
+      {/* HERO SECTION */}
+      <section style={{ maxWidth: "1100px", margin: "0 auto", padding: "80px 20px" }}>
+        <motion.h1 
+          initial={{ opacity: 0, y: 20 }} 
+          animate={{ opacity: 1, y: 0 }} 
+          transition={{ duration: 0.6 }} 
+          style={{ fontSize: "48px", fontWeight: "800", marginBottom: "16px" }}
+        >
+          Kunal Nagarchi
+        </motion.h1>
+        <motion.h2 
+          initial={{ opacity: 0, y: 20 }} 
+          animate={{ opacity: 1, y: 0 }} 
+          transition={{ delay: 0.1 }} 
+          style={{ fontSize: "22px", color: "#38bdf8", marginBottom: "24px" }}
+        >
+          Digital Marketing • B2B Sales • Operations (SAP MM)
+        </motion.h2>
+        <p style={{ maxWidth: "720px", fontSize: "18px", lineHeight: "1.6", color: "#cbd5f5" }}>
+          Result‑oriented professional helping companies grow through data‑driven digital marketing, high‑performance B2B sales, and SAP‑driven operational excellence.
+        </p>
+        <div style={{ display: "flex", gap: "16px", marginTop: "32px", flexWrap: "wrap" }}>
+          <a href="mailto:kunalnangarchikn123@gmail.com" style={btnPrimary}>Hire Me</a>
+          <a href="https://www.linkedin.com/in/kunal-nagarchi" target="_blank" rel="noopener noreferrer" style={btnSecondary}>LinkedIn</a>
+        </div>
+      </section>
+
+      {/* STATS SECTION */}
+      <section style={{ background: "#020617" }}>
+        <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "60px 20px", display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(200px,1fr))", gap: "24px" }}>
+          {stats.map((s, i) => (
+            <div key={i} style={card}>
+              <h3 style={{ fontSize: "36px", fontWeight: "800", color: "#38bdf8", margin: "0" }}>{s.value}</h3>
+              <p style={{ color: "#cbd5f5", marginTop: "8px" }}>{s.label}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* SKILLS SECTION */}
+      <section style={{ maxWidth: "1100px", margin: "0 auto", padding: "80px 20px" }}>
+        <h2 style={sectionTitle}>Core Expertise</h2>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(260px,1fr))", gap: "24px" }}>
+          {skills.map((s, i) => (
+            <div key={i} style={card}>{s}</div>
+          ))}
+        </div>
+      </section>
+
+      {/* EXPERIENCE SECTION */}
+      <section style={{ background: "#020617" }}>
+        <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "80px 20px" }}>
+          <h2 style={sectionTitle}>Professional Experience</h2>
+          {experience.map((e, i) => (
+            <div key={i} style={{ ...card, marginBottom: "20px" }}>
+              <h3 style={{ fontSize: "20px", fontWeight: "700", marginBottom: "4px" }}>{e.role}</h3>
+              <p style={{ color: "#38bdf8", marginBottom: "12px" }}>{e.company}</p>
+              <ul style={{ lineHeight: "1.6", color: "#cbd5f5", paddingLeft: "20px" }}>
+                {e.points.map((p, j) => <li key={j} style={{ marginBottom: "8px" }}>{p}</li>)}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer style={{ textAlign: "center", padding: "40px 20px", color: "#94a3b8", borderTop: "1px solid rgba(255,255,255,0.1)" }}>
+        <p>📧 kunalnangarchikn123@gmail.com | 📍 Udaipur, India</p>
+        <p style={{ marginTop: "8px" }}>© {new Date().getFullYear()} Kunal Nagarchi</p>
+      </footer>
+    </main>
+  );
+}
