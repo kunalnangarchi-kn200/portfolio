@@ -24,26 +24,26 @@ const experience = [
     role: "Marketing Executive (Offer Department)",
     company: "Tempsens, Udaipur (2025-Present)",
     points: [
-      "Streamlining SAP-based quotation and client query processes for faster response times. [cite: 13]",
-      "Managing end-to-end tender documentation for large-scale industrial projects. [cite: 13]",
-      "Analyzing client specifications to ensure 100% compliance in technical proposals. [cite: 14]",
+      "Streamlining SAP-based quotation and client query processes for faster response times.",
+      "Managing end-to-end tender documentation for large-scale industrial projects.",
+      "Analyzing client specifications to ensure 100% compliance in technical proposals.",
     ],
   },
   {
     role: "Digital Marketing & Sales Executive",
     company: "Gulshan Infra Projects Pvt. Ltd. (2024-2025)",
     points: [
-      "Spearheaded digital campaigns that resulted in a 20% increase in online engagement. [cite: 15]",
-      "Grew social media presence by 30% through targeted content and trend analysis. [cite: 16]",
-      "Optimized CRM systems to track high-value leads, improving conversion rates significantly. [cite: 17]",
+      "Spearheaded digital campaigns that resulted in a 20% increase in online engagement.",
+      "Grew social media presence by 30% through targeted content and trend analysis.",
+      "Optimized CRM systems to track high-value leads, improving conversion rates significantly.",
     ],
   },
   {
     role: "B2B Sales Executive",
     company: "IndiaMart, Udaipur (Jan 2024 - Jun 2024)",
     points: [
-      "Led a high-performing sales team, achieving a 25% growth in monthly lead generation. [cite: 21]",
-      "Expanded the active client base by 10% through strategic networking and cold calling. [cite: 22]",
+      "Led a high-performing sales team, achieving a 25% growth in monthly lead generation.",
+      "Expanded the active client base by 10% through strategic networking and cold calling.",
     ],
   },
   {
@@ -51,7 +51,7 @@ const experience = [
     company: "RADAGAST, Udaipur (Jun 2023 - Oct 2023)",
     points: [
       "Surpassed quarterly sales targets by 15% using an integrated marketing approach. ",
-      "Achieved a high client satisfaction rate by ensuring 24-hour query resolution. [cite: 24]",
+      "Achieved a high client satisfaction rate by ensuring 24-hour query resolution.",
     ],
   },
   {
