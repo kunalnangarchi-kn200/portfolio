@@ -22,20 +22,44 @@ const skills = [
 const experience = [
   {
     role: "Marketing Executive (Offer Department)",
-    company: "Tempsens, Udaipur",
+    company: "Tempsens, Udaipur (2025-Present)",
     points: [
-      "Managed SAP‑based quotations and technical offers",
-      "Handled large‑scale industrial tender documentation",
-      "Ensured 100% compliance with client specifications",
+      "Streamlining SAP-based quotation and client query processes for faster response times. [cite: 13]",
+      "Managing end-to-end tender documentation for large-scale industrial projects. [cite: 13]",
+      "Analyzing client specifications to ensure 100% compliance in technical proposals. [cite: 14]",
     ],
   },
   {
     role: "Digital Marketing & Sales Executive",
-    company: "Gulshan Infra Projects Pvt. Ltd.",
+    company: "Gulshan Infra Projects Pvt. Ltd. (2024-2025)",
     points: [
-      "Improved online engagement by 20%",
-      "Increased social media growth by 30%",
-      "Optimized CRM to improve lead conversion",
+      "Spearheaded digital campaigns that resulted in a 20% increase in online engagement. [cite: 15]",
+      "Grew social media presence by 30% through targeted content and trend analysis. [cite: 16]",
+      "Optimized CRM systems to track high-value leads, improving conversion rates significantly. [cite: 17]",
+    ],
+  },
+  {
+    role: "B2B Sales Executive",
+    company: "IndiaMart, Udaipur (Jan 2024 - Jun 2024)",
+    points: [
+      "Led a high-performing sales team, achieving a 25% growth in monthly lead generation. [cite: 21]",
+      "Expanded the active client base by 10% through strategic networking and cold calling. [cite: 22]",
+    ],
+  },
+  {
+    role: "B2B Marketing Executive",
+    company: "RADAGAST, Udaipur (Jun 2023 - Oct 2023)",
+    points: [
+      "Surpassed quarterly sales targets by 15% using an integrated marketing approach. ",
+      "Achieved a high client satisfaction rate by ensuring 24-hour query resolution. [cite: 24]",
+    ],
+  },
+  {
+    role: "Customer Service Associate",
+    company: "Reliance Retail, Udaipur (Jun 2022 - Mar 2023)",
+    points: [
+      "Improved NPS/CSAT scores by 10% through proactive customer handling. ",
+      "Mentored and trained 5+ new hires in product knowledge and communication standards. ",
     ],
   },
 ];
