@@ -100,7 +100,7 @@ export default function Home() {
           Result‑oriented professional helping companies grow through data‑driven digital marketing, high‑performance B2B sales, and SAP‑driven operational excellence.
         </p>
         <div style={{ display: "flex", gap: "16px", marginTop: "32px", flexWrap: "wrap" }}>
-          <a href="mailto:kunalnangarchikn123@gmail.com" style={btnPrimary}>Hire Me</a>
+          <a href="mailto:kunalnangarchikn123@gmail.com" style={btnPrimary}>Hire</a>
           <a href="https://www.linkedin.com/in/kunal-nagarchi" target="_blank" rel="noopener noreferrer" style={btnSecondary}>LinkedIn</a>
         </div>
       </section>
